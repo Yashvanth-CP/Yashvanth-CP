@@ -1,15 +1,7 @@
-## Hi there 👋
+Yashvanth CP
 
-<!--
-**Yashvanth-CP/Yashvanth-CP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE Student | AI & Machine Learning Enthusiast | Hackathon Builder
 
-I'm a Computer Science student learning:
-- Python
-- C++
-- Data Structures & Algorithms
-- Machine Learning
-- Artificial Intelligence
+Then a short introduction:
 
-## 🔥 My GitHub Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Yashvanth-CP)](https://git.io/streak-stats)
+I am a Computer Science student passionate about Artificial Intelligence, Machine Learning, and building technology solutions for real-world problems. Currently focused on Python, Machine Learning, Deep Learning, AI agents, and full-stack AI applications.
